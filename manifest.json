@@ -1,0 +1,40 @@
+{
+  "manifest_version": 3,
+  "name": "Surveil Me",
+  "version": "1.0.0",
+  "description": "Know when you're feeding billionaires your data. Learn how algorithms work, what alternatives exist, and why corporate PsyOps keep you hooked.",
+  "permissions": [
+    "activeTab",
+    "storage"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.svg",
+      "48": "icons/icon48.svg",
+      "128": "icons/icon128.svg"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "css": ["content.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "icons": {
+    "16": "icons/icon16.svg",
+    "48": "icons/icon48.svg",
+    "128": "icons/icon128.svg"
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "surveil-me@extension",
+      "strict_min_version": "109.0"
+    }
+  }
+}

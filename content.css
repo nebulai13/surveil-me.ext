@@ -1,0 +1,117 @@
+/* Surveil Me - Content Script Styles */
+
+#surveil-me-notification {
+  position: fixed;
+  top: 16px;
+  right: 16px;
+  z-index: 2147483647;
+  max-width: 360px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 14px;
+  line-height: 1.5;
+  animation: surveil-me-slide-in 0.3s ease-out;
+}
+
+@keyframes surveil-me-slide-in {
+  from {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+#surveil-me-notification.surveil-me-hiding {
+  animation: surveil-me-slide-out 0.3s ease-in forwards;
+}
+
+@keyframes surveil-me-slide-out {
+  from {
+    transform: translateX(0);
+    opacity: 1;
+  }
+  to {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+}
+
+.surveil-me-content {
+  background: #1a1a2e;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+  overflow: hidden;
+}
+
+.surveil-me-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 16px;
+  color: white;
+}
+
+.surveil-me-critical .surveil-me-header {
+  background: linear-gradient(135deg, #c0392b, #e74c3c);
+}
+
+.surveil-me-high .surveil-me-header {
+  background: linear-gradient(135deg, #d35400, #e67e22);
+}
+
+.surveil-me-medium .surveil-me-header {
+  background: linear-gradient(135deg, #f39c12, #f1c40f);
+  color: #1a1a2e;
+}
+
+.surveil-me-low .surveil-me-header {
+  background: linear-gradient(135deg, #27ae60, #2ecc71);
+}
+
+.surveil-me-icon {
+  font-size: 20px;
+}
+
+.surveil-me-title {
+  flex: 1;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.surveil-me-close {
+  background: none;
+  border: none;
+  color: inherit;
+  font-size: 24px;
+  cursor: pointer;
+  padding: 0;
+  line-height: 1;
+  opacity: 0.7;
+  transition: opacity 0.2s;
+}
+
+.surveil-me-close:hover {
+  opacity: 1;
+}
+
+.surveil-me-body {
+  padding: 12px 16px;
+  color: #eaeaea;
+}
+
+.surveil-me-psyop {
+  margin: 0 0 8px 0;
+  font-size: 13px;
+}
+
+.surveil-me-psyop strong {
+  color: #e94560;
+}
+
+.surveil-me-tip {
+  margin: 0;
+  font-size: 12px;
+  color: #a0a0a0;
+}

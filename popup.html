@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Surveil Me</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>👁️ Surveil Me</h1>
+      <p class="tagline">Know who's watching</p>
+    </header>
+
+    <div id="loading" class="loading">
+      <div class="spinner"></div>
+      <p>Checking this site...</p>
+    </div>
+
+    <div id="no-data" class="no-data hidden">
+      <div class="icon">✓</div>
+      <h2>No tracking data found</h2>
+      <p>This site isn't in our database (yet). That doesn't mean it's safe—just that we haven't documented it.</p>
+    </div>
+
+    <div id="site-info" class="site-info hidden">
+      <div class="severity-banner" id="severity-banner">
+        <span class="severity-icon" id="severity-icon"></span>
+        <span class="severity-text" id="severity-text"></span>
+      </div>
+
+      <div class="owner-section">
+        <h2>Who's profiting from you?</h2>
+        <div class="owner-card">
+          <div class="owner-name" id="owner-name"></div>
+          <div class="net-worth" id="net-worth"></div>
+        </div>
+      </div>
+
+      <div class="section collapsible">
+        <h3 class="section-header" data-section="data-collected">
+          <span>📊 What they collect</span>
+          <span class="toggle">▼</span>
+        </h3>
+        <ul class="section-content" id="data-collected"></ul>
+      </div>
+
+      <div class="section collapsible">
+        <h3 class="section-header" data-section="algorithm">
+          <span>🤖 How the algorithm works</span>
+          <span class="toggle">▼</span>
+        </h3>
+        <div class="section-content" id="algorithm"></div>
+      </div>
+
+      <div class="section collapsible">
+        <h3 class="section-header" data-section="psyops">
+          <span>🧠 PsyOps they use on you</span>
+          <span class="toggle">▼</span>
+        </h3>
+        <ul class="section-content" id="psyops"></ul>
+      </div>
+
+      <div class="section collapsible">
+        <h3 class="section-header" data-section="check">
+          <span>🔍 How to check what they have</span>
+          <span class="toggle">▼</span>
+        </h3>
+        <ul class="section-content" id="check"></ul>
+      </div>
+
+      <div class="section collapsible">
+        <h3 class="section-header" data-section="alternatives">
+          <span>🚪 Escape routes</span>
+          <span class="toggle">▼</span>
+        </h3>
+        <ul class="section-content" id="alternatives"></ul>
+      </div>
+    </div>
+
+    <footer>
+      <p>Your attention is the product. Take it back.</p>
+    </footer>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

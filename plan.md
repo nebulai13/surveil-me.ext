@@ -1,0 +1,1 @@
+write an extension for all browsers that is telling you when you are feeding billionairs your data, how the algorithms work in low key language and how to check what they are doing, what alternatives there are, why corperate PsyOps are used to control them and hold them in loops of compliance
